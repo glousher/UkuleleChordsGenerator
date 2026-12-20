@@ -1,0 +1,120 @@
+<Window x:Class="UkuleleChordsGenerator.MainWindow"
+        xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:UkuleleChordsGenerator"
+        Title="{x:Static local:Strings.WindowTitle}" Width="1050" Height="750"
+        MinWidth="830" MinHeight="620" Background="#F4F1EB"
+        FontFamily="Segoe UI" Foreground="#263A38">
+    <Window.Styles>
+        <Style Selector="TextBox">
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="BorderBrush" Value="#D8DFD9"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+        <Style Selector="ComboBox">
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderBrush" Value="#D8DFD9"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+    </Window.Styles>
+
+    <Grid Margin="36">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Margin="0,0,0,24">
+            <TextBlock Text="{x:Static local:Strings.Brand}" Foreground="#B5764F"
+                       FontWeight="Bold" FontSize="12"/>
+            <TextBlock Text="{x:Static local:Strings.Heading}" FontSize="29"
+                       FontWeight="SemiBold" Margin="0,6,0,0" TextWrapping="Wrap"/>
+            <TextBlock Text="{x:Static local:Strings.Description}"
+                       Foreground="#6C7C77" FontSize="14" Margin="0,6,0,0" TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="24"/>
+                <ColumnDefinition Width="1.1*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Background="White" CornerRadius="14" Padding="26">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel>
+                        <TextBlock Text="{x:Static local:Strings.YourChord}" FontWeight="SemiBold" FontSize="20"/>
+                        <TextBlock Text="{x:Static local:Strings.ChordName}" FontWeight="Bold" FontSize="11"
+                                   Foreground="#71817C" Margin="0,25,0,8"/>
+                        <TextBox x:Name="ChordName" Text="C" MaxLength="80"
+                                 ToolTip.Tip="{x:Static local:Strings.NameTooltip}"/>
+                        <TextBlock Text="{x:Static local:Strings.Examples}"
+                                   Foreground="#71817C" FontSize="12" Margin="0,6,0,0"
+                                   TextWrapping="Wrap"/>
+                        <TextBlock x:Name="ChordStatus" Foreground="#A63E2F" FontSize="12"
+                                   Margin="0,4,0,0" TextWrapping="Wrap"/>
+
+                        <TextBlock Text="{x:Static local:Strings.Positions}" FontWeight="Bold" FontSize="11"
+                                   Foreground="#71817C" Margin="0,25,0,8"/>
+                        <TextBlock Text="{x:Static local:Strings.StringOrder}"
+                                   Foreground="#71817C" TextWrapping="Wrap" Margin="0,0,0,16"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Margin="0,0,6,0">
+                                <TextBlock Text="{x:Static local:Strings.StringG}" FontWeight="SemiBold" Margin="0,0,0,7"/>
+                                <ComboBox x:Name="StringG" ToolTip.Tip="{x:Static local:Strings.StringGTooltip}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="1" Margin="0,0,6,0">
+                                <TextBlock Text="{x:Static local:Strings.StringC}" FontWeight="SemiBold" Margin="0,0,0,7"/>
+                                <ComboBox x:Name="StringC" ToolTip.Tip="{x:Static local:Strings.StringCTooltip}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="2" Margin="0,0,6,0">
+                                <TextBlock Text="{x:Static local:Strings.StringE}" FontWeight="SemiBold" Margin="0,0,0,7"/>
+                                <ComboBox x:Name="StringE" ToolTip.Tip="{x:Static local:Strings.StringETooltip}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="3">
+                                <TextBlock Text="{x:Static local:Strings.StringA}" FontWeight="SemiBold" Margin="0,0,0,7"/>
+                                <ComboBox x:Name="StringA" ToolTip.Tip="{x:Static local:Strings.StringATooltip}"/>
+                            </StackPanel>
+                        </Grid>
+                        <Border Background="#F4F7F2" CornerRadius="8" Padding="14" Margin="0,22,0,0">
+                            <TextBlock Text="{x:Static local:Strings.Legend}"
+                                       TextWrapping="Wrap" LineHeight="21" Foreground="#60736B"/>
+                        </Border>
+                        <Button x:Name="ExportButton" Content="{x:Static local:Strings.ExportButton}" Click="ExportClick" Margin="0,26,0,0"
+                                Background="#24594E" Foreground="White" BorderThickness="0"
+                                Padding="18,13" FontSize="15" FontWeight="SemiBold" Cursor="Hand"/>
+                        <TextBlock x:Name="ExportStatus" Margin="0,10,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+
+            <Border Grid.Column="2" Background="#E5ECE5" CornerRadius="14" Padding="22">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="{x:Static local:Strings.Preview}" FontWeight="Bold" FontSize="11"
+                               Foreground="#71817C" Margin="0,0,0,16"/>
+                    <Viewbox Grid.Row="1" Stretch="Uniform">
+                        <StackPanel x:Name="Diagram" Width="360" Background="White">
+                            <TextBlock x:Name="DiagramTitle" FontSize="27" FontWeight="SemiBold"
+                                       TextAlignment="Center" TextWrapping="Wrap"
+                                       Foreground="#263A38" Margin="20,24,20,0"/>
+                            <Canvas x:Name="DiagramCanvas" Width="360" Height="270"
+                                    Background="White" Margin="0,4,0,24"/>
+                        </StackPanel>
+                    </Viewbox>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

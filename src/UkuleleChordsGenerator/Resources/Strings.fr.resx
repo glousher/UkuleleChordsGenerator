@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="WindowTitle" xml:space="preserve"><value>Atelier d'accords ukulélé</value></data>
+  <data name="Brand" xml:space="preserve"><value>ATELIER UKULÉLÉ</value></data>
+  <data name="Heading" xml:space="preserve"><value>Créez votre diagramme d'accord</value></data>
+  <data name="Description" xml:space="preserve"><value>Composez votre accord, puis exportez-le en image.</value></data>
+  <data name="YourChord" xml:space="preserve"><value>Votre accord</value></data>
+  <data name="ChordName" xml:space="preserve"><value>NOM DE L'ACCORD</value></data>
+  <data name="NameTooltip" xml:space="preserve"><value>Nom affiché au-dessus du diagramme</value></data>
+  <data name="Examples" xml:space="preserve"><value>Ex. : C, Am, G7, Bbmaj7, F#m7</value></data>
+  <data name="Positions" xml:space="preserve"><value>POSITIONS DES CORDES</value></data>
+  <data name="StringOrder" xml:space="preserve"><value>De gauche à droite : sol, do, mi, la.</value></data>
+  <data name="StringG" xml:space="preserve"><value>SOL · G</value></data>
+  <data name="StringC" xml:space="preserve"><value>DO · C</value></data>
+  <data name="StringE" xml:space="preserve"><value>MI · E</value></data>
+  <data name="StringA" xml:space="preserve"><value>LA · A</value></data>
+  <data name="StringGTooltip" xml:space="preserve"><value>Position de la corde sol</value></data>
+  <data name="StringCTooltip" xml:space="preserve"><value>Position de la corde do</value></data>
+  <data name="StringETooltip" xml:space="preserve"><value>Position de la corde mi</value></data>
+  <data name="StringATooltip" xml:space="preserve"><value>Position de la corde la</value></data>
+  <data name="Legend" xml:space="preserve"><value>0 = corde à vide  ·  X = corde muette&#10;Les nombres indiquent les cases à jouer.</value></data>
+  <data name="ExportButton" xml:space="preserve"><value>Exporter en PNG</value></data>
+  <data name="Preview" xml:space="preserve"><value>APERÇU EN DIRECT</value></data>
+  <data name="UnsupportedChord" xml:space="preserve"><value>Accord non reconnu ou sans position disponible ; les positions restent inchangées.</value></data>
+  <data name="UntitledChord" xml:space="preserve"><value>Accord sans nom</value></data>
+  <data name="ExportDialog" xml:space="preserve"><value>Exporter le diagramme</value></data>
+  <data name="ExportFilename" xml:space="preserve"><value>accord</value></data>
+  <data name="PngType" xml:space="preserve"><value>Image PNG</value></data>
+  <data name="ExportSuccess" xml:space="preserve"><value>Le diagramme a été exporté.</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Impossible d'exporter le fichier : {0}</value></data>
+</root>

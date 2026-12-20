@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="WindowTitle" xml:space="preserve"><value>Oficina de acordes de ukulele</value></data>
+  <data name="Brand" xml:space="preserve"><value>OFICINA DE UKULELE</value></data>
+  <data name="Heading" xml:space="preserve"><value>Crie seu diagrama de acorde</value></data>
+  <data name="Description" xml:space="preserve"><value>Crie seu acorde e exporte-o como imagem.</value></data>
+  <data name="YourChord" xml:space="preserve"><value>Seu acorde</value></data>
+  <data name="ChordName" xml:space="preserve"><value>NOME DO ACORDE</value></data>
+  <data name="NameTooltip" xml:space="preserve"><value>Nome exibido acima do diagrama</value></data>
+  <data name="Examples" xml:space="preserve"><value>Ex.: C, Am, G7, Bbmaj7, F#m7</value></data>
+  <data name="Positions" xml:space="preserve"><value>POSIÇÕES DAS CORDAS</value></data>
+  <data name="StringOrder" xml:space="preserve"><value>Da esquerda para a direita: sol, dó, mi, lá.</value></data>
+  <data name="StringG" xml:space="preserve"><value>SOL · G</value></data>
+  <data name="StringC" xml:space="preserve"><value>DÓ · C</value></data>
+  <data name="StringE" xml:space="preserve"><value>MI · E</value></data>
+  <data name="StringA" xml:space="preserve"><value>LÁ · A</value></data>
+  <data name="StringGTooltip" xml:space="preserve"><value>Posição da corda sol</value></data>
+  <data name="StringCTooltip" xml:space="preserve"><value>Posição da corda dó</value></data>
+  <data name="StringETooltip" xml:space="preserve"><value>Posição da corda mi</value></data>
+  <data name="StringATooltip" xml:space="preserve"><value>Posição da corda lá</value></data>
+  <data name="Legend" xml:space="preserve"><value>0 = corda solta  ·  X = corda abafada&#10;Os números indicam as casas a tocar.</value></data>
+  <data name="ExportButton" xml:space="preserve"><value>Exportar como PNG</value></data>
+  <data name="Preview" xml:space="preserve"><value>PRÉ-VISUALIZAÇÃO AO VIVO</value></data>
+  <data name="UnsupportedChord" xml:space="preserve"><value>Acorde não reconhecido ou sem posição disponível; as posições permanecem inalteradas.</value></data>
+  <data name="UntitledChord" xml:space="preserve"><value>Acorde sem nome</value></data>
+  <data name="ExportDialog" xml:space="preserve"><value>Exportar diagrama</value></data>
+  <data name="ExportFilename" xml:space="preserve"><value>acorde</value></data>
+  <data name="PngType" xml:space="preserve"><value>Imagem PNG</value></data>
+  <data name="ExportSuccess" xml:space="preserve"><value>O diagrama foi exportado.</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Não foi possível exportar o arquivo: {0}</value></data>
+</root>

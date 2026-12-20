@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="WindowTitle" xml:space="preserve"><value>Ukulele Chord Studio</value></data>
+  <data name="Brand" xml:space="preserve"><value>UKULELE STUDIO</value></data>
+  <data name="Heading" xml:space="preserve"><value>Create your chord diagram</value></data>
+  <data name="Description" xml:space="preserve"><value>Build your chord, then export it as an image.</value></data>
+  <data name="YourChord" xml:space="preserve"><value>Your chord</value></data>
+  <data name="ChordName" xml:space="preserve"><value>CHORD NAME</value></data>
+  <data name="NameTooltip" xml:space="preserve"><value>Name displayed above the diagram</value></data>
+  <data name="Examples" xml:space="preserve"><value>E.g. C, Am, G7, Bbmaj7, F#m7</value></data>
+  <data name="Positions" xml:space="preserve"><value>STRING POSITIONS</value></data>
+  <data name="StringOrder" xml:space="preserve"><value>From left to right: G, C, E, A.</value></data>
+  <data name="StringG" xml:space="preserve"><value>G</value></data>
+  <data name="StringC" xml:space="preserve"><value>C</value></data>
+  <data name="StringE" xml:space="preserve"><value>E</value></data>
+  <data name="StringA" xml:space="preserve"><value>A</value></data>
+  <data name="StringGTooltip" xml:space="preserve"><value>G string position</value></data>
+  <data name="StringCTooltip" xml:space="preserve"><value>C string position</value></data>
+  <data name="StringETooltip" xml:space="preserve"><value>E string position</value></data>
+  <data name="StringATooltip" xml:space="preserve"><value>A string position</value></data>
+  <data name="Legend" xml:space="preserve"><value>0 = open string  ·  X = muted string&#10;Numbers indicate the frets to play.</value></data>
+  <data name="ExportButton" xml:space="preserve"><value>Export as PNG</value></data>
+  <data name="Preview" xml:space="preserve"><value>LIVE PREVIEW</value></data>
+  <data name="UnsupportedChord" xml:space="preserve"><value>Chord not recognized or no position available; the positions remain unchanged.</value></data>
+  <data name="UntitledChord" xml:space="preserve"><value>Unnamed chord</value></data>
+  <data name="ExportDialog" xml:space="preserve"><value>Export diagram</value></data>
+  <data name="ExportFilename" xml:space="preserve"><value>chord</value></data>
+  <data name="PngType" xml:space="preserve"><value>PNG image</value></data>
+  <data name="ExportSuccess" xml:space="preserve"><value>The diagram was exported.</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Could not export the file: {0}</value></data>
+</root>
